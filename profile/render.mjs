@@ -142,10 +142,8 @@ function header(th) {
 }
 
 function about(th) {
-  const n = cfg.about.length, H = 110 + n * 52 + 24, c = card(1280, H, th, { T: 12 });
-  [th.sq[1], th.sq[2], th.sq[3]].forEach((f, i) => c.rect(32 + i * 18, 30, 12, f));
-  c.text(112, 42, `$ git log --graph --oneline`, { size: 17, fill: th.sub });
-  const y = (i) => 120 + i * 52, p = (s) => ((s / c.T) * 100).toFixed(3), d1 = 0.5, d2 = 0.5 + n * 0.55;
+  const n = cfg.about.length, H = n * 52 + 44, c = card(1280, H, th, { T: 12 });
+  const y = (i) => 48 + i * 52, p = (s) => ((s / c.T) * 100).toFixed(3), d1 = 0.5, d2 = 0.5 + n * 0.55;
   c.css.push(`@keyframes draw{0%,${p(d1)}%{transform:scaleY(0);opacity:1}${p(d2)}%,${p(c.T - 1.3)}%{transform:scaleY(1);opacity:1}${p(c.T - 0.8)}%,100%{transform:scaleY(1);opacity:0}}.draw{animation:draw ${c.T}s linear infinite;transform-box:fill-box;transform-origin:50% 0}`);
   c.add(`<rect class="draw" x="58" y="${y(0)}" width="4" height="${y(n - 1) - y(0)}" fill="${th.sq[2]}"/>`);
   cfg.about.forEach((a, i) => {
