@@ -1,0 +1,175 @@
+{
+  "username": "mohitjaguri10-coder",
+  "name": "Mohit",
+  "role": "Full stack developer · websites & portfolio sites",
+  "location": "Dehradun, India",
+  "photo": "profile/assets/photo.jpg",
+  "photoCrop": {
+    "left": 0,
+    "top": 0,
+    "size": 1
+  },
+  "about": [
+    {
+      "message": "feat: working on a real project, UniconAds",
+      "date": "Dec 2026",
+      "head": true
+    },
+    {
+      "message": "learn: new skills, FDE by Anthropic",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "feat: graduated BCA, HNB Garhwal University",
+      "date": "Jun 2026"
+    },
+    {
+      "message": "chore: joined UniconAds as backend web developer",
+      "date": "Feb 2026"
+    },
+    {
+      "message": "docs: earned Cyber Security Analyst cert, NCVET",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    {
+      "name": "JavaScript",
+      "slug": "javascript"
+    },
+    {
+      "name": "TypeScript",
+      "slug": "typescript"
+    },
+    {
+      "name": "Python",
+      "slug": "python"
+    },
+    {
+      "name": "Node.js",
+      "slug": "nodedotjs"
+    },
+    {
+      "name": "Express",
+      "slug": "express"
+    },
+    {
+      "name": "FastAPI",
+      "slug": "fastapi"
+    },
+    {
+      "name": "React",
+      "slug": "react"
+    },
+    {
+      "name": "Next.js",
+      "slug": "nextdotjs"
+    },
+    {
+      "name": "Tailwind",
+      "slug": "tailwindcss"
+    },
+    {
+      "name": "PostgreSQL",
+      "slug": "postgresql"
+    },
+    {
+      "name": "Prisma",
+      "slug": "prisma"
+    },
+    {
+      "name": "MongoDB",
+      "slug": "mongodb"
+    },
+    {
+      "name": "Redis",
+      "slug": "redis"
+    },
+    {
+      "name": "Docker",
+      "slug": "docker"
+    },
+    {
+      "name": "Actions",
+      "slug": "githubactions"
+    },
+    {
+      "name": "Linux",
+      "slug": "linux"
+    }
+  ],
+  "projects": [
+    {
+      "name": "HabitTracker",
+      "url": "https://github.com/mohitjaguri10-coder/HabitTracker",
+      "description": "Social habit tracking platform with JWT auth and a fully containerized dev setup.",
+      "language": "TypeScript",
+      "tags": [
+        "Prisma",
+        "PostgreSQL",
+        "Docker"
+      ]
+    },
+    {
+      "name": "Randomly",
+      "url": "https://github.com/mohitjaguri10-coder/Randomly",
+      "description": "Real-time anonymous chat built on WebSockets and Redis Pub/Sub.",
+      "language": "JavaScript",
+      "tags": [
+        "WebSockets",
+        "Redis",
+        "Real-time"
+      ]
+    },
+    {
+      "name": "ask-pdf",
+      "url": "https://github.com/mohitjaguri10-coder/ask-pdf",
+      "description": "Ask questions about any PDF in plain language using vector search.",
+      "language": "Python",
+      "tags": [
+        "FastAPI",
+        "LlamaIndex",
+        "Pinecone"
+      ]
+    },
+    {
+      "name": "mohitjaguri10-coder",
+      "url": "https://github.com/mohitjaguri10-coder/mohitjaguri10-coder",
+      "description": "This profile: animated SVG cards drawn from squares and refreshed daily.",
+      "language": "JavaScript",
+      "tags": [
+        "Node.js",
+        "SVG",
+        "GitHub Actions"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "sub": "say hi",
+      "url": "https://www.instagram.com/",
+      "slug": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "sub": "@mohitjaguri10-coder",
+      "url": "https://github.com/mohitjaguri10-coder",
+      "slug": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "sub": "mohit-jaguri",
+      "url": "https://linkedin.com/in/mohit-jaguri",
+      "slug": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sub": "mohitjaguri10@gmail.com",
+      "url": "mailto:mohitjaguri10@gmail.com",
+      "slug": "gmail"
+    }
+  ],
+  "photoFlip": true,
+  "photoCutout": "profile/assets/photo-mask.png"
+}
